@@ -1,16 +1,28 @@
-## Hi there 👋
+# Irwan Setiadi – Data Analyst & QA Portfolio
 
-<!--
-**irwansetiadi/irwansetiadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Experienced IT professional with 15+ years in software development, data processing, and system validation.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Data Analysis: Excel, SQL, Python (basic)
+- Testing: Manual Testing, Bug Reporting, Code Review
+- Programming: VB.NET, ASP.NET, PHP
+- Tools: GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+
+### 1. Data Analysis & Reporting
+- Cleaned and analyzed financial dataset
+- Built automated reports using Python & Excel
+- Identified trends and anomalies
+
+### 2. AI Code Testing
+- Evaluated AI-generated code
+- Identified bugs, edge cases, and logic issues
+- Provided structured feedback
+
+### 3. SQL Data Exploration
+- Wrote SQL queries for business insights
+- Performed data validation and aggregation
+
+## 📫 Contact
+Email: setiadi.irwan@gmail.com
