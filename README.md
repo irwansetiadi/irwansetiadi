@@ -22,7 +22,7 @@ I am an IT professional with experience building desktop and web applications an
 
 ## Featured Project
 
-### [Data Entry & Excel Portfolio]([https://github.com/irwansetiadi/portofolio-data](https://irwansetiadi.github.io/portofolio-data/))
+### [Data Entry & Excel Portfolio](https://irwansetiadi.github.io/portofolio-data/)
 
 An interactive Indonesian-language portfolio with three fictional data projects. Visitors can search, filter, and sort tables and download the included workbooks.
 
