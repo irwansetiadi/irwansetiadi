@@ -27,7 +27,7 @@ An interactive portfolio in Indonesian featuring three projects with fictional d
 
 ## Professional Experience
 
-### Komisi Pemilihan Umum (KPU) — Finance Specialist
+### Komisi Pemilihan Umum (KPU) — Finance
 
 *January 2010 – Present | Bogor, Indonesia*
 
