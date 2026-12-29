@@ -19,7 +19,7 @@ I work at the intersection of application development and data processing. I hav
 
 ## Portfolio
 
-### [Programmer Portfolio](https://irwansetiadi.github.io/portofolio-programmer/)
+### [Programmer Portfolio](https://irwansetiadi.github.io/programmer-portfolio/)
 Stockroom, a Laravel inventory demonstration with automated tests.
 
 ### [Data Entry & Excel Portfolio](https://irwansetiadi.github.io/portofolio-data/)
