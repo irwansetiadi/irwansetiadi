@@ -17,13 +17,19 @@ I work at the intersection of application development and data processing. I hav
 | Databases | MySQL, Microsoft SQL Server |
 | Data processing | Excel, data entry, reporting, financial data |
 
-## Featured Project
+## Portfolio
+
+### [Programmer Portfolio](https://irwansetiadi.github.io/portofolio-programmer/)
+Stockroom, a Laravel inventory demonstration with automated tests.
 
 ### [Data Entry & Excel Portfolio](https://irwansetiadi.github.io/portofolio-data/)
 
 An interactive portfolio in Indonesian featuring three projects with fictional data. Explore searchable, filterable, sortable tables and download the included Excel workbooks.
 
-**Technologies:** HTML, CSS, JavaScript, Excel
+
+## Availability
+
+Open to remote, freelance and contract opportunities. Based in Indonesia.
 
 ## Professional Experience
 
